@@ -1,0 +1,18 @@
+# --- Sistema Operacional ---
+# Arquivos inúteis que o Windows e o Mac criam nas pastas
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Editores de Código ---
+# Configurações do VS Code ou outros editores (não devem ir para o GitHub)
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Logs e Temporários ---
+# Arquivos de erro ou registros temporários
+*.log
+tmp/
+temp/
