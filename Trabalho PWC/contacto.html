@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Contacto - Luthier & Co.</title>
+</head>
+<body class="bg-[#0f0f0f] text-gray-200 flex flex-col min-h-screen">
+
+    <header class="glass sticky top-0 z-50 p-5 bg-black/80 backdrop-blur-md border-b border-amber-900/20">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="font-brand text-2xl tracking-[0.3em] text-amber-500 uppercase font-bold">Luthier & Co.</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex gap-4 text-xs font-semibold uppercase tracking-widest">
+                    <li><a href="index.html" class="hover:text-amber-400 transition">Início</a></li>
+                    <li><a href="sobre.html" class="hover:text-amber-400 transition">Sobre</a></li>
+                    <li><a href="equipa.html" class="hover:text-amber-400 transition">Mestres</a></li>
+                    <li><a href="projetos.html" class="hover:text-amber-400 transition">Coleções</a></li>
+                    <li><a href="contacto.html" class="text-amber-500 border-b border-amber-500 pb-1">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow container mx-auto py-16 px-6 max-w-4xl">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl text-amber-500 mb-4 italic font-serif">Solicitar Orçamento</h2>
+            <p class="text-gray-500 tracking-[0.2em] uppercase text-[10px]">Peças personalizadas sob consulta</p>
+        </div>
+
+        <section class="bg-zinc-900/40 p-8 md:p-12 rounded-3xl border border-amber-900/10 shadow-2xl">
+            <form action="#" method="POST" class="space-y-6">
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-amber-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Nome Completo</label>
+                        <input type="text" placeholder="Ex: Maestro Silva" class="w-full bg-black/50 border border-zinc-800 rounded-lg p-3 text-sm focus:border-amber-500 outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-amber-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Correio Eletrónico</label>
+                        <input type="email" placeholder="maestro@exemplo.com" class="w-full bg-black/50 border border-zinc-800 rounded-lg p-3 text-sm focus:border-amber-500 outline-none transition">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-amber-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Instrumento de Interesse</label>
+                    <select class="w-full bg-black/50 border border-zinc-800 rounded-lg p-3 text-sm focus:border-amber-500 outline-none transition text-gray-400">
+                        <option value="" disabled selected>Selecione uma obra do nosso catálogo...</option>
+                        
+                        <optgroup label="Cordas Dedilhadas & Clássicas">
+                            <option value="guitarra">Midnight Archtop (Guitarra Jazz)</option>
+                            <option value="alaude">Antique Lute (Alaúde Antigo)</option>
+                            <option value="harpa">Celestial Harp (Harpa de Concerto)</option>
+                        </optgroup>
+
+                        <optgroup label="Cordas Friccionadas (Orquestra)">
+                            <option value="violino">Legacy Violin (Violino)</option>
+                            <option value="violoncelo">Solo Cello (Violoncelo)</option>
+                            <option value="contrabaixo">Deep Bass (Contrabaixo)</option>
+                        </optgroup>
+
+                        <optgroup label="Teclas & Percussão">
+                            <option value="piano">Majestic Grand (Piano de Cauda)</option>
+                            <option value="timbales">Orchestra Timpani (Timbales)</option>
+                        </optgroup>
+
+                        <optgroup label="Sopro (Madeiras & Metais)">
+                            <option value="saxofone">Noir Saxophone (Saxofone)</option>
+                            <option value="flauta">Silver Flute (Flauta Transversal)</option>
+                            <option value="clarinete">Ebony Woodwind (Clarinete)</option>
+                            <option value="trompete">Golden Trumpet (Trompete)</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-amber-500 text-[10px] uppercase tracking-widest mb-2 font-bold">Especificações do Pedido</label>
+                    <textarea rows="4" placeholder="Descreva detalhes como madeiras preferidas ou acabamentos..." class="w-full bg-black/50 border border-zinc-800 rounded-lg p-3 text-sm focus:border-amber-500 outline-none transition"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-amber-600 hover:bg-amber-500 text-black font-bold py-4 rounded-lg uppercase text-xs tracking-[0.3em] transition duration-300 shadow-lg shadow-amber-900/20">
+                    Enviar Solicitação de Luthieria
+                </button>
+
+            </form>
+        </section>
+
+        <div class="mt-12 grid md:grid-cols-3 gap-8 text-center text-zinc-500">
+            <div>
+                <h4 class="text-white text-xs uppercase mb-2">Ateliê</h4>
+                <p class="text-[11px]">Rua dos Mestres, 123<br>Porto, Portugal</p>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase mb-2">Horário</h4>
+                <p class="text-[11px]">Segunda a Sexta<br>09:00 — 18:00</p>
+            </div>
+            <div>
+                <h4 class="text-white text-xs uppercase mb-2">Telefone</h4>
+                <p class="text-[11px]">+351 220 000 000</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black py-8 border-t border-amber-900/20 text-center">
+        <p class="text-gray-700 text-[9px] tracking-[0.5em] uppercase">Luthier & Co. | Excelência Musical 2026</p>
+    </footer>
+
+</body>
+</html>

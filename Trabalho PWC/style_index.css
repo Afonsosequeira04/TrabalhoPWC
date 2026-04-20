@@ -1,0 +1,160 @@
+/* --- 1. DEFINIÇÃO DE CORES E VARIÁVEIS --- */
+:root {
+    --bg-dark: #0f0f0f;
+    --amber-main: #f59e0b;   /* Gold Bright / Amber 500 */
+    --amber-muted: rgba(245, 158, 11, 0.4); /* Gold Soft */
+    --amber-dark: #b45309;   /* Cor base para botões e bordas */
+    --text-gray: #a1a1aa;
+    --white-soft: #e5e7eb;
+}
+
+/* --- 2. GERAL --- */
+body {
+    background-color: var(--bg-dark) !important;
+    color: var(--white-soft) !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+}
+
+/* --- 3. HEADER & NAVEGAÇÃO --- */
+.glass {
+    background: rgba(0, 0, 0, 0.9) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(180, 83, 9, 0.3);
+}
+
+.logo {
+    color: var(--amber-main) !important;
+    font-size: 1.5rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--white-soft) !important;
+    text-decoration: none;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--amber-main) !important;
+}
+
+.nav-link.active {
+    color: var(--amber-main) !important;
+    border-bottom: 2px solid var(--amber-main);
+    padding-bottom: 5px;
+}
+
+/* --- 4. SECÇÃO HERO --- */
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.25;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, var(--bg-dark));
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+/* Efeito Destacado no "Silêncio" (Saturação + Glow) */
+.highlight {
+    color: var(--amber-main) !important;
+    font-family: serif;
+    font-style: italic;
+    text-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
+    filter: saturate(1.5);
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--text-gray) !important;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+}
+
+/* --- 5. COMPONENTES DE EQUIPA E TEXTOS --- */
+.section-title, .highlight-text, .member-name {
+    color: var(--amber-main) !important;
+    font-family: serif;
+    font-style: italic;
+}
+
+.member-role {
+    color: var(--text-gray) !important;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* --- 6. TABELAS (Layout de Mestres) --- */
+.table-container {
+    background-color: rgba(24, 24, 27, 0.5);
+    border: 1px solid rgba(180, 83, 9, 0.3);
+}
+
+.table-head {
+    background-color: rgba(180, 83, 9, 0.1) !important;
+    color: var(--amber-main) !important;
+}
+
+.experience-tag {
+    color: var(--amber-main) !important;
+}
+
+/* --- 7. BOTÕES E EFEITOS --- */
+.btn-main {
+    background-color: var(--amber-dark) !important;
+    color: #000 !important;
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 0.8rem;
+    padding: 12px 24px;
+    letter-spacing: 0.2em;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.btn-main:hover {
+    background-color: var(--amber-main) !important;
+    box-shadow: 0 0 30px rgba(245, 158, 11, 0.5);
+    transform: scale(1.05);
+}
+
+.glow-effect {
+    background-color: var(--amber-dark);
+    filter: blur(20px);
+    opacity: 0.2;
+}
+
+/* --- 8. FOOTER --- */
+.footer-custom {
+    background-color: black;
+    border-top: 1px solid rgba(180, 83, 9, 0.2);
+    padding: 2.5rem 0;
+}
+
+.footer-text {
+    color: var(--text-gray);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}

@@ -1,0 +1,105 @@
+/* 1. DEFINIÇÃO DAS CORES (Muda aqui, muda em tudo) */
+:root {
+    --bg-dark: #0f0f0f;      /* O preto profundo que estavas a usar */
+    --amber-main: #f59e0b;   /* O cor de laranja/âmbar do Tailwind (amber-500) */
+    --amber-dark: #b45309;   /* Tom mais escuro para bordas (amber-700) */
+    --text-gray: #9ca3af;    /* Cinzento para descrições (gray-400) */
+    --white-soft: #e5e7eb;   /* Branco suave para leitura */
+}
+
+/* 2. ESTILOS GERAIS */
+body {
+    background-color: var(--bg-dark) !important;
+    color: var(--white-soft) !important;
+    font-family: sans-serif;
+}
+
+/* 3. HEADER & NAVEGAÇÃO */
+.glass {
+    background: rgba(0, 0, 0, 0.8) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(180, 83, 9, 0.3); /* Usando amber-dark */
+}
+
+.logo {
+    color: var(--amber-main) !important;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+}
+
+.nav-link {
+    color: var(--white-soft) !important;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--amber-main) !important;
+}
+
+.nav-link.active {
+    color: var(--amber-main) !important;
+    border-bottom: 2px solid var(--amber-main);
+}
+
+/* 4. TÍTULOS E DESTAQUES (Usados no Sobre e Mestres) */
+.section-title {
+    color: var(--amber-main) !important;
+    font-family: serif;
+    font-style: italic;
+}
+
+.highlight-text {
+    color: var(--amber-main);
+}
+
+.hero-description {
+    color: var(--text-gray) !important;
+}
+
+/* 5. TABELA DE MESTRES */
+.table-container {
+    background-color: rgba(24, 24, 27, 0.5); /* Fundo da tabela */
+    border: 1px solid rgba(180, 83, 9, 0.3);
+}
+
+.table-head {
+    background-color: rgba(180, 83, 9, 0.1) !important;
+    color: var(--amber-main) !important;
+}
+
+.experience-tag {
+    color: var(--amber-main) !important;
+}
+
+/* 6. BOTÕES E EFEITOS */
+.btn-main {
+    background-color: var(--amber-dark) !important;
+    color: black !important;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: var(--amber-main) !important;
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+}
+
+/* Efeito Glow para Imagens */
+.glow-effect {
+    background-color: var(--amber-dark);
+    filter: blur(20px);
+    opacity: 0.2;
+}
+
+/* 7. FOOTER */
+.footer-custom {
+    border-top: 1px solid rgba(180, 83, 9, 0.2);
+    background-color: black;
+}
+
+.footer-text {
+    color: var(--text-gray);
+}

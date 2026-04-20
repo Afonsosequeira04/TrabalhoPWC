@@ -1,0 +1,97 @@
+/* --- 1. VARIÁVEIS --- */
+:root {
+    --gold: rgba(245, 158, 11, 0.4);
+    --gold-bright: rgba(245, 158, 11, 1);
+    --amber-dark: #b45309;
+    --dark-bg: #0f0f0f;
+    --gray-text: #a1a1aa;
+}
+
+/* --- 2. GERAL --- */
+body {
+    background-color: var(--dark-bg) !important;
+    color: white !important;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+}
+
+/* --- 3. HEADER --- */
+.glass {
+    background: rgba(0, 0, 0, 0.9) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(180, 83, 9, 0.3);
+}
+
+.logo {
+    color: var(--gold-bright) !important;
+    font-size: 1.5rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    text-decoration: none;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.nav-link.active { color: var(--gold-bright) !important; border-bottom: 2px solid var(--gold-bright); }
+
+/* --- 4. BACKGROUND IMAGE (O QUE FALTAVA) --- */
+.hero-image-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.15; /* Fica bem discreto por trás */
+    position: absolute;
+}
+
+.hero-overlay-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, var(--dark-bg) 90%);
+}
+
+/* --- 5. TEXTO --- */
+.section-title {
+    color: var(--gold-bright) !important;
+    font-size: 3rem;
+    font-family: serif;
+    font-style: italic;
+    text-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.highlight-text { color: var(--gold-bright); filter: saturate(1.5); }
+.hero-description { color: var(--gray-text) !important; line-height: 1.8; }
+
+/* --- 6. IMAGEM DA PIANISTA (BRILHO E BORDA) --- */
+.image-premium-wrapper {
+    position: relative;
+    border: 2px solid var(--amber-dark);
+    border-radius: 24px;
+    box-shadow: 0 0 40px rgba(180, 83, 9, 0.4);
+    overflow: hidden;
+    line-height: 0;
+    transition: 0.5s ease;
+    background: var(--dark-bg); /* Garante que o fundo da imagem seja sólido */
+}
+
+.about-img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.6s ease;
+}
+
+.group:hover .image-premium-wrapper {
+    border-color: var(--gold-bright);
+    box-shadow: 0 0 60px rgba(245, 158, 11, 0.5);
+}
+
+.group:hover .about-img { transform: scale(1.05); }
+
+/* --- 7. FOOTER --- */
+.footer-custom { border-top: 1px solid rgba(180, 83, 9, 0.2); background-color: black; padding: 30px 0; }
+.footer-text { color: var(--gray-text); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.2em; }

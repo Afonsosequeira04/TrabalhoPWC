@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style_sobre.css">
+    <title>Sobre - Luthier & Co.</title>
+</head>
+<body class="bg-dark text-light flex flex-col min-h-screen">
+
+    <header class="glass sticky top-0 z-50 p-5">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="logo">Luthier & Co.</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex gap-6">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link active">Sobre</a></li>
+                    <li><a href="equipa.html" class="nav-link">Mestres</a></li>
+                    <li><a href="projetos.html" class="nav-link">Coleções</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow relative overflow-hidden">
+        
+        <div class="absolute inset-0 -z-10">
+            <img src="https://images.unsplash.com/photo-1552422535-c45813c61732?w=1600" 
+                 alt="Fundo Oficina" 
+                 class="hero-image-bg">
+            <div class="hero-overlay-bg"></div>
+        </div>
+
+        <section class="container mx-auto py-32 px-6 max-w-6xl grid md:grid-cols-2 gap-16 items-center">
+            
+            <article class="order-2 md:order-1">
+                <h2 class="section-title">O Legado do Som</h2>
+                <div class="content-text space-y-6">
+                    <p class="hero-description">
+                        Fundada no Porto, a <strong class="highlight-text">Luthier & Co.</strong> nasceu da paixão pela lutheria tradicional. Acreditamos que um instrumento não é apenas um objeto, mas uma extensão da alma do músico.
+                    </p>
+                    <p class="hero-description">
+                        Cada pedaço de madeira é selecionado pela sua ressonância e história, garantindo que cada nota conte uma narrativa única.
+                    </p>
+                </div>
+            </article>
+
+            <div class="order-1 md:order-2 flex justify-center group">
+                <div class="image-premium-wrapper">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=800" 
+                         alt="Pianista ao piano" 
+                         class="about-img">
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer-custom py-10 text-center">
+        <p class="footer-text">EXCELÊNCIA ACÚSTICA &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style_equipa.css">
+    <title>Mestres - Luthier & Co.</title>
+</head>
+<body class="bg-dark text-light flex flex-col min-h-screen">
+
+    <header class="glass sticky top-0 z-50 p-5">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="logo">Luthier & Co.</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex gap-4">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="equipa.html" class="nav-link active">Mestres</a></li>
+                    <li><a href="projetos.html" class="nav-link">Coleções</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow container mx-auto py-20 px-6">
+        <section class="max-w-4xl mx-auto">
+            <header class="text-center mb-16">
+                <h2 class="section-title uppercase tracking-widest">Os Nossos Luthiers</h2>
+                <p class="hero-description italic">Mãos que moldam a perfeição acústica.</p>
+            </header>
+            
+            <div class="table-container overflow-hidden rounded-2xl shadow-2xl">
+                <table class="w-full text-left border-collapse">
+                    <thead class="table-head">
+                        <tr>
+                            <th class="p-6">Mestre</th>
+                            <th class="p-6">Especialidade</th>
+                            <th class="p-6">Experiência</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-body">
+                        <tr>
+                            <td class="p-6 member-name-table">Afonso Sequeira</td>
+                            <td class="p-6 italic">Arquitetura de Pianos</td>
+                            <td class="p-6 experience-tag">5 Anos</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 member-name-table">Filipe Vilhena</td>
+                            <td class="p-6 italic">Guitarrista</td>
+                            <td class="p-6 experience-tag">7 Anos</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="table-foot">
+                        <tr>
+                            <td colspan="3" class="p-4 text-center">
+                                Oficinas certificadas pela Guilda Internacional de Luthiers
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <div class="image-wrapper mt-12">
+                <div class="glow-effect"></div>
+                <img src="https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=1000" 
+                     alt="Instrumentos em exposição" 
+                     class="about-img rounded-2xl opacity-40">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-custom py-8 text-center">
+        <p class="footer-text">Luthier & Co | 2026</p>
+    </footer>
+
+</body>
+</html>

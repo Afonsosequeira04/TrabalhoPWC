@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style_index.css">
+    <title>Luthier & Co. | Som de Prestígio</title>
+</head>
+<body class="bg-dark text-light">
+
+    <header class="glass sticky top-0 z-50 p-5">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="logo">Luthier & Co.</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex gap-6">
+                    <li><a href="index.html" class="nav-link active">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="equipa.html" class="nav-link">Mestres</a></li>
+                    <li><a href="projetos.html" class="nav-link">Coleções</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-container relative h-[85vh] flex items-center justify-center text-center px-6">
+            <div class="absolute inset-0 -z-10 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=2000" 
+                     alt="Estúdio de música" 
+                     class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <article class="max-w-3xl">
+                <h2 class="hero-title">A Arte de Esculpir <span class="highlight">O Silêncio</span></h2>
+                <p class="hero-description">Criamos instrumentos únicos para artistas que não aceitam compromissos na sua sonoridade.</p>
+                
+                <div class="mt-20 flex justify-center gap-6 flex-wrap">
+                    <a href="projetos.html" class="btn-main inline-block px-12 py-4 rounded-full transition-all transform hover:scale-105">
+                        Ver Coleção
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer-custom py-10 text-center">
+        <p class="footer-text">&copy; 2026 Luthier & Co | Excelência em Luthieria</p>
+    </footer>
+
+</body>
+</html>
